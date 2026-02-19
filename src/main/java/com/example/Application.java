@@ -20,7 +20,7 @@ public class Application {
         System.out.println(a + " - " + b + " = " + calc.subtract(a, b));
         System.out.println(a + " * " + b + " = " + calc.multiply(a, b));
         System.out.println(a + " / " + b + " = " + calc.divide(a, b));
-        System.out.println("This is My calculator project");
+        //System.out.println("This is My calculator project");
         System.out.println("\n=== Application Completed Successfully ===");
     }
 }
